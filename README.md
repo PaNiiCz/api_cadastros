@@ -136,4 +136,4 @@ POST /api/produtos/
 
 ## Autor
 
-Desenvolvido por Rhuan.
+Desenvolvido por Rhuan Garcia.
